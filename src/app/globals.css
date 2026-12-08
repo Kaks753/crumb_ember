@@ -3,6 +3,8 @@
 /* Custom Animations */
 @import "./animations.css";
 
+/* v2: cache bust - force fresh Tailwind build */
+
 @theme {
   --font-display: "Fraunces", serif;
   --font-body: "Inter", sans-serif;
