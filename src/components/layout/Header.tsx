@@ -31,7 +31,7 @@ export function Header() {
     <header className={cn("site-header sticky top-0 z-100 transition-all duration-200", isScrolled && "shadow-sm")}>
       <div className="container site-header-inner">
         <Link href="/" className="site-logo-wrapper" aria-label="Crumb & Ember - Home">
-          <svg className="site-logo" viewBox="0 0 120 40" fill="none" aria-hidden="true">
+          <svg className="site-logo" viewBox="0 0 220 40" fill="none" aria-hidden="true">
             <text x="0" y="28" fontFamily="Fraunces, serif" fontSize="28" fontWeight="600" fill="#241A14">Crumb &amp; Ember</text>
           </svg>
         </Link>

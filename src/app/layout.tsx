@@ -3,6 +3,7 @@ import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { ScrollReveal } from "@/components/layout/ScrollReveal";
 import { CartPopover } from "@/components/cart/CartPopover";
 import { ToastContainer } from "@/components/ui/Toast";
 import { bakeryInfo } from "@/lib/data";
@@ -109,6 +110,11 @@ export default function RootLayout({
     <html lang="en" className={`${fraunces.variable} ${inter.variable} antialiased`}>
       <head>
         <script
+          dangerouslySetInnerHTML={{
+            __html: "document.documentElement.classList.add('js')",
+          }}
+        />
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
@@ -124,6 +130,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <ScrollReveal />
         <CartPopover />
         <ToastContainer />
       </body>

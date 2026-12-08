@@ -43,7 +43,7 @@ export function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-brand">
-            <svg className="site-logo" viewBox="0 0 120 40" fill="none" aria-hidden="true">
+            <svg className="site-logo" viewBox="0 0 220 40" fill="none" aria-hidden="true">
               <text x="0" y="28" fontFamily="Fraunces, serif" fontSize="28" fontWeight="600" fill="#FDF8F5">Crumb &amp; Ember</text>
             </svg>
             <p>{bakeryInfo.tagline} Slow-fermented loaves, laminated pastry and celebration cakes — mixed by hand, baked over embers.</p>
