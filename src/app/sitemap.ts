@@ -4,7 +4,7 @@ import { products } from "@/lib/data";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://Kaks753.github.io/crumb_ember";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://crumb-ember.vercel.app";
 
   const staticRoutes = [
     "",

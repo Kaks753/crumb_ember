@@ -28,7 +28,6 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://Kaks753.github.io/crumb_ember"),
   title: {
     default: "Crumb & Ember — Wood-Fired Artisan Bakery",
     template: "%s | Crumb & Ember",
@@ -42,13 +41,12 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://Kaks753.github.io/crumb_ember",
     siteName: "Crumb & Ember",
     title: "Crumb & Ember — Wood-Fired Artisan Bakery",
     description: "Bread worth waking up for. Slow-fermented loaves and pastry, baked over embers before sunrise.",
     images: [
       {
-        url: "https://Kaks753.github.io/crumb_ember/assets/img/hero-bread.webp",
+        url: "/assets/img/hero-bread.webp",
         width: 1200,
         height: 630,
         alt: "Crumb & Ember artisan bread",
@@ -59,14 +57,14 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Crumb & Ember — Wood-Fired Artisan Bakery",
     description: "Bread worth waking up for. Slow-fermented loaves and pastry, baked over embers before sunrise.",
-    images: ["https://Kaks753.github.io/crumb_ember/assets/img/hero-bread.webp"],
+    images: ["/assets/img/hero-bread.webp"],
   },
   icons: {
-    icon: "https://Kaks753.github.io/crumb_ember/assets/img/favicon.svg",
-    shortcut: "https://Kaks753.github.io/crumb_ember/assets/img/favicon.svg",
-    apple: "https://Kaks753.github.io/crumb_ember/assets/img/logo.svg",
+    icon: "/assets/img/favicon.svg",
+    shortcut: "/assets/img/favicon.svg",
+    apple: "/assets/img/logo.svg",
   },
-  manifest: "https://Kaks753.github.io/crumb_ember/site.webmanifest",
+  manifest: "/site.webmanifest",
   verification: {
     google: "google-site-verification-code",
   },
@@ -77,13 +75,14 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://crumb-ember.vercel.app";
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Bakery",
     name: bakeryInfo.name,
     description: bakeryInfo.description,
-    url: "https://Kaks753.github.io/crumb_ember",
-    image: "https://Kaks753.github.io/crumb_ember/assets/img/hero-bread.webp",
+    url: siteUrl,
+    image: `${siteUrl}/assets/img/hero-bread.webp`,
     telephone: bakeryInfo.phone,
     email: bakeryInfo.email,
     priceRange: "$$",

@@ -2,7 +2,6 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "export",
-  basePath: "/crumb_ember",
   images: {
     unoptimized: true,
     remotePatterns: [

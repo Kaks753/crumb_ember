@@ -2,8 +2,8 @@
 User-agent: *
 Allow: /
 
-# Sitemap
-Sitemap: https://crumb-ember.com/sitemap.xml
+# Sitemap (update to your actual domain)
+Sitemap: https://crumb-ember.vercel.app/sitemap.xml
 
 # Disallow admin/cart/checkout pages from crawling
 Disallow: /checkout

@@ -66,7 +66,6 @@ html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  --base-path: '/crumb_ember';
 }
 
 body {
@@ -540,7 +539,7 @@ input, textarea, select {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("/crumb_ember/assets/img/hero-bread.webp");
+  background-image: url("/assets/img/hero-bread.webp");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
