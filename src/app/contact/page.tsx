@@ -319,8 +319,7 @@ export default function ContactPage() {
   className={cn(
     "inline-flex items-center justify-center gap-2 px-7 py-3 text-lg font-medium rounded-lg transition-all duration-200 whitespace-nowrap",
     "bg-charcoal-950 text-cream-50 hover:bg-ember-700"
-  )}
->
+  )}>
   Browse the Menu
 </Link>
                 </div>

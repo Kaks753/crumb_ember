@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { bakeryInfo, values } from "@/lib/data";
 
 export default function AboutPage() {
@@ -130,7 +131,7 @@ export default function AboutPage() {
                 We're at 12 Mill Lane, Old Town. Tue–Sun, from 7 AM.
               </p>
             </div>
-            <a href="/contact" className="btn btn-light btn-lg">Plan your visit</a>
+            <Link href="/contact" className="btn btn-light btn-lg">Plan your visit</Link>
           </div>
         </div>
       </section>

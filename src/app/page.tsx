@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/Button";
 import { ProductCard } from "@/components/product/ProductCard";
 import { getFeaturedProducts, values, testimonials, bakeryInfo } from "@/lib/data";
 import { cn } from "@/lib/utils";
+import { BASE_PATH } from "@/lib/constants";
 
 export default function HomePage() {
   const featuredProducts = getFeaturedProducts().slice(0, 3);
@@ -12,7 +13,7 @@ export default function HomePage() {
     <>
       {/* Hero Section */}
       <section className="hero relative min-h-[70vh] flex items-center bg-charcoal-950 text-cream-50 overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/assets/img/hero-bread.webp')] bg-cover bg-center bg-no-repeat opacity-15" aria-hidden="true" />
+        <div className="absolute inset-0" aria-hidden="true" style={{ backgroundImage: `url(${BASE_PATH}/assets/img/hero-bread.webp)`, backgroundSize: "cover", backgroundPosition: "center", backgroundRepeat: "no-repeat", opacity: 0.15 }} />
         <div className="container relative z-10 hero-inner max-w-2xl">
           <p className="eyebrow eyebrow-light mb-3">Artisan bakery · Fired daily since 2019</p>
           <h1 className="font-display font-bold text-4xl md:text-5xl lg:text-6xl leading-tight mb-6">
@@ -117,7 +118,7 @@ export default function HomePage() {
           <div className="split grid gap-8 md:grid-cols-2 items-center">
             <figure className="split-media reveal rounded-xl overflow-hidden">
               <Image
-                src="/assets/img/kneading.webp"
+                src={`${BASE_PATH}/assets/img/kneading.webp`}
                 alt="Baker shaping dough by hand on a floured wooden bench"
                 width={1200}
                 height={800}

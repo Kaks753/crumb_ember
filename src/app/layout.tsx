@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     description: "Bread worth waking up for. Slow-fermented loaves and pastry, baked over embers before sunrise.",
     images: [
       {
-        url: "/assets/img/hero-bread.webp",
+        url: "https://Kaks753.github.io/crumb_ember/assets/img/hero-bread.webp",
         width: 1200,
         height: 630,
         alt: "Crumb & Ember artisan bread",
@@ -59,14 +59,14 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Crumb & Ember — Wood-Fired Artisan Bakery",
     description: "Bread worth waking up for. Slow-fermented loaves and pastry, baked over embers before sunrise.",
-    images: ["/assets/img/hero-bread.webp"],
+    images: ["https://Kaks753.github.io/crumb_ember/assets/img/hero-bread.webp"],
   },
   icons: {
-    icon: "/assets/img/favicon.svg",
-    shortcut: "/assets/img/favicon.svg",
-    apple: "/assets/img/logo.svg",
+    icon: "https://Kaks753.github.io/crumb_ember/assets/img/favicon.svg",
+    shortcut: "https://Kaks753.github.io/crumb_ember/assets/img/favicon.svg",
+    apple: "https://Kaks753.github.io/crumb_ember/assets/img/logo.svg",
   },
-  manifest: "/site.webmanifest",
+  manifest: "https://Kaks753.github.io/crumb_ember/site.webmanifest",
   verification: {
     google: "google-site-verification-code",
   },
