@@ -1,0 +1,17 @@
+{
+  "name": "Crumb & Ember",
+  "short_name": "Crumb & Ember",
+  "description": "Wood-fired artisan bakery. Slow-fermented sourdough, laminated pastry and celebration cakes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdf8f5",
+  "theme_color": "#241a14",
+  "icons": [
+    {
+      "src": "/assets/img/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

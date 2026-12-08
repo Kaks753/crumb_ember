@@ -1,0 +1,12 @@
+# Crumb & Ember robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://crumb-ember.com/sitemap.xml
+
+# Disallow admin/cart/checkout pages from crawling
+Disallow: /checkout
+Disallow: /api/
+Disallow: /cart
+Disallow: /account
